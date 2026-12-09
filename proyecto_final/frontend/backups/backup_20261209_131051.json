@@ -1,0 +1,30 @@
+{
+    "fecha_backup": "2026-12-09 13:10:51",
+    "productos": [
+        {
+            "id": 1,
+            "nombre": "Cafe molido 50 gr",
+            "precio": "18500.00",
+            "stock": 3,
+            "activo": false
+        },
+        {
+            "id": 2,
+            "nombre": "Marihuana 300 gr",
+            "precio": "50000.00",
+            "stock": 2,
+            "activo": true
+        }
+    ],
+    "ventas": [
+        {
+            "id": 1,
+            "fecha": "2026-12-09T18:09:49.801771Z",
+            "cliente": "Alexander",
+            "metodo_pago": "EFECTIVO",
+            "observaciones": "Ninguno",
+            "total": 0
+        }
+    ],
+    "detalles": []
+}

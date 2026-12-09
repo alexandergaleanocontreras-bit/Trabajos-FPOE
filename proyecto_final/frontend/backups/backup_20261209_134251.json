@@ -1,0 +1,47 @@
+{
+    "fecha_backup": "2026-12-09 13:42:51",
+    "productos": [
+        {
+            "id": 1,
+            "nombre": "Cafe molido 50 gr",
+            "precio": "18500.00",
+            "stock": 20,
+            "activo": false
+        },
+        {
+            "id": 4,
+            "nombre": "Cafe Juan Valdez instantaneo",
+            "precio": "45000.00",
+            "stock": 6,
+            "activo": true
+        },
+        {
+            "id": 5,
+            "nombre": "Cafe en grano 150 gr",
+            "precio": "25000.00",
+            "stock": 8,
+            "activo": true
+        }
+    ],
+    "ventas": [
+        {
+            "id": 2,
+            "fecha": "2026-12-09T18:18:21.920403Z",
+            "cliente": "Alexander Galeano",
+            "metodo_pago": "TRANSFERENCIA",
+            "observaciones": "",
+            "total": 180000.0
+        }
+    ],
+    "detalles": [
+        {
+            "id": 5,
+            "venta": 2,
+            "producto": 4,
+            "producto_nombre": "Cafe Juan Valdez instantaneo",
+            "cantidad": 4,
+            "precio_unitario": "45000.00",
+            "subtotal": 180000.0
+        }
+    ]
+}
