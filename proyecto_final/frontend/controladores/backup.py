@@ -43,4 +43,4 @@ class HiloBackup(threading.Thread):
             self.realizar_backup()
 
     def detener(self):
-        self.evento_detener.set()   
+        self.evento_detener.set()

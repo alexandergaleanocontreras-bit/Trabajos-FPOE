@@ -55,9 +55,6 @@ class Interfaz():
 
         self.ventana_principal.mainloop()
 
-    # =========================================================================
-    # PESTAÑA 1: PRODUCTOS (CRUD completo con GET, POST, PUT, PATCH, DELETE)
-    # =========================================================================
     def construir_tab_productos(self, padre):
         frame_form = ttk.LabelFrame(padre, text='Datos del producto', padding=10)
         frame_form.pack(fill='x', pady=(0, 10))
@@ -241,14 +238,10 @@ class Interfaz():
         except ErrorComunicacion as error:
             messagebox.showerror('No se pudo eliminar', str(error))
 
-    # =========================================================================
-    # PESTAÑA 2: VENTAS Y DETALLES DE VENTA
-    # =========================================================================
     def construir_tab_ventas(self, padre):
         panel_superior = ttk.Frame(padre)
         panel_superior.pack(fill='both', expand=True)
 
-        # Izquierda: Crear y listar ventas
         izq = ttk.LabelFrame(panel_superior, text='1. Registro de Ventas', padding=8)
         izq.pack(side='left', fill='both', expand=True, padx=(0, 6))
 
@@ -287,7 +280,6 @@ class Interfaz():
         izq.rowconfigure(4, weight=1)
         izq.columnconfigure(1, weight=1)
 
-        # Derecha: Detalles de la venta seleccionada
         der = ttk.LabelFrame(panel_superior, text='2. Detalles de la Venta Seleccionada', padding=8)
         der.pack(side='right', fill='both', expand=True, padx=(6, 0))
 
