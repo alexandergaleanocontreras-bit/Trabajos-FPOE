@@ -1,0 +1,16 @@
+hora,ciudad,temperatura,humedad,origen
+15:18:52,Caicedonia,23.8,69,automática
+15:19:06,Sevilla,23.9,56,automática
+15:19:18,Tuluá,24.2,59,automática
+15:19:29,Armenia,21.0,43,automática
+15:19:53,Caicedonia,24.6,82,automática
+15:20:06,Sevilla,21.4,94,automática
+15:20:19,Tuluá,25.7,65,automática
+15:20:46,Cali,30.1,83,automática
+15:20:58,Caicedonia,22.3,54,automática
+15:21:19,Armenia,30.4,56,manual
+15:21:23,Tuluá,22.3,94,automática
+15:21:36,Armenia,30.3,40,automática
+15:21:38,Sevilla,29.2,64,manual
+15:21:49,Cali,30.3,91,automática
+15:22:01,Caicedonia,27.1,62,automática
